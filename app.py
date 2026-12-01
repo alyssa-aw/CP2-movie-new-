@@ -166,7 +166,7 @@ def page_banner(stem, eyebrow, title, subtitle):
 def get_poster(movie):
     title, year = str(movie['Release Group']), int(movie['Year'])
     try:
-        key = st.secrets.get('TMDB_API_KEY', '')
+        key = st.secrets.get('TMDB_API_KEY', 'c5ae3394985dd525de4e33bcda2d541b')
     except Exception:
         key = ''
     return poster_url(title, year, key)
